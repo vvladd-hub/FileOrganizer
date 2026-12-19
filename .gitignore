@@ -1,0 +1,64 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js
+node_modules/
+npm-debug.log*
+coverage/
+
+# Build output
+dist/
+build/
+bin/
+obj/
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Local databases
+*.sqlite
+*.sqlite3
+
+# Manual testing and temporary test data
+/ManualTest/
+/tests/organizer-test-*/
+/tests/organizer-ui-*/
+/tests/ui-test-*/
+/tests/ui-visual-*/
+/tests/exe-test-*/
+/tests/exe-visual-*/
+*.temp
+*.dmp
+
+# PyInstaller intermediate files
+*.spec
